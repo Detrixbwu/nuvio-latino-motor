@@ -1,0 +1,42 @@
+{
+  "name": "Motor Latino Personal",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "lamovie",
+      "name": "LaMovie",
+      "description": "Películas y Series en Latino (API Directa • Vimeos / VidHide)",
+      "version": "1.0.0",
+      "author": "Detrix",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/lamovie.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["es"]
+    },
+    {
+      "id": "cinecalidad",
+      "name": "CineCalidad",
+      "description": "Películas en Latino (cinecalidad.am • GoodStream / VOE / Vimeos)",
+      "version": "1.0.0",
+      "author": "Detrix",
+      "supportedTypes": ["movie"],
+      "filename": "providers/cinecalidad.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["es"]
+    },
+    {
+      "id": "hackstore",
+      "name": "HackStore",
+      "description": "Películas y Series en Latino (hackstore2.com)",
+      "version": "1.0.0",
+      "author": "Detrix",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/hackstore.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["es"]
+    }
+  ]
+}
